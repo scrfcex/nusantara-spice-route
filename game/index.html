@@ -7,8 +7,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="sea" width="1280" height="800"></canvas>
-<div id="hint">WASD / arrows sail &amp; walk · Shift full sail · E dock / board · M chart · Space anchor</div>
+<div id="stage"></div>
+<div id="vignette"></div>
+<div id="quest" class="panel">
+  <div class="quest-kicker">⚜ Spice Route Quest</div>
+  <div id="quest-text">Carry batik cloth east to Makassar</div>
+  <div id="quest-meta">Cargo: batik cloth · Day 1 · 40 gold</div>
+</div>
+<div id="compass" class="panel"><span id="compass-strip"></span><i id="compass-needle">▲</i></div>
+<canvas id="minimap" width="248" height="124"></canvas>
+<div id="title">NUSANTARA<span>Sail the Spice Route</span></div>
+<div id="prompt"></div>
+<div id="toast"></div>
+<canvas id="chart" width="1280" height="720"></canvas>
+<div id="hint">WASD sail &amp; walk · Shift full sail · E dock / board · drag mouse orbit · wheel zoom · M chart · Space anchor</div>
 <script type="module" src="src/main.js"></script>
 </body>
 </html>
