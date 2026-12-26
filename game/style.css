@@ -1,0 +1,7 @@
+html, body { margin: 0; padding: 0; background: #06283d; overflow: hidden; }
+#sea { display: block; width: 100vw; height: 100vh; }
+#hint {
+  position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+  font: 13px Georgia, serif; color: #ffe9b8; background: rgba(4, 32, 48, .55);
+  padding: 4px 14px; border-radius: 20px; pointer-events: none; white-space: nowrap;
+}
